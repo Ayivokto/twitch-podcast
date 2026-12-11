@@ -9,6 +9,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Soirée JDR - NOUVEL ARC DE NOYÉ-LE-PUY</title>
+      <description>Soirée JDR - NOUVEL ARC DE NOYÉ-LE-PUY</description>
+      <guid isPermaLink="false">twitch-v2954937477</guid>
+      <pubDate>Thu, 10 Dec 2026 19:12:10 GMT</pubDate>
+      <link>https://www.twitch.tv/videos/2954937477</link>
+      <enclosure url="https://github.com/Ayivokto/twitch-podcast/releases/download/vod-v2954937477/v2954937477.m4a" length="120280753" type="audio/x-m4a"/>
+      <itunes:duration>14473</itunes:duration>
+      <itunes:image href="https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/bf9c414b0abe33378965_zawa_prod_319692461541_1796929924//thumb/thumb0-0x0.jpg"/>
+    </item>
+    <item>
       <title>G MILGRAM vs SILENT JILL + FREZE vs une MEDIUM : je donne leur chance à des zeteticiens apolitiques</title>
       <description>G MILGRAM vs SILENT JILL + FREZE vs une MEDIUM : je donne leur chance à des zeteticiens apolitiques</description>
       <guid isPermaLink="false">twitch-v2953812202</guid>
